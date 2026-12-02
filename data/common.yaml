@@ -25,6 +25,9 @@ hiera::cmdpath:
 # Enable Package Inventory by default
 puppet_enterprise::profile::agent::package_inventory_enabled: true
 
+# Enable longer sessions so we don't get session timeouts during demos
+puppet_enterprise::profile::console::rbac_session_timeout: 86400
+
 # Add legacy facts and allow increased facts limits
 puppet_agent::config:
   - section: main
