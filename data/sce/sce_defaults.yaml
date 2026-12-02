@@ -33,3 +33,5 @@ sce_linux::config:
     - 'ensure_firewalld_is_installed'
     - 'ensure_firewalld_service_is_enabled_and_running'
     - 'ensure_time_synchronization_is_in_use'
+    - 'ensure_access_to_etccron_yearly_is_configured'
+    - 'ensure_web_server_services_are_not_in_use'    
