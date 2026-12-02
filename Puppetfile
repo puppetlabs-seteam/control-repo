@@ -88,7 +88,7 @@ mod 'puppetlabs-node_encrypt', '3.1.0'
 #mod 'tse-winntp', '1.0.1'             # Likely ununsed. Uncomment and run code deploy if needed.
 
 ## Application & Middleware Modules
-mod 'puppetlabs-apache', '12.3.1'
+mod 'puppetlabs-apache', :latest
 mod 'puppetlabs-chocolatey', '8.0.2'
 mod 'puppetlabs-docker', '10.3.0'
 mod 'puppetlabs-haproxy', '8.2.0'
