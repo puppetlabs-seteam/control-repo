@@ -8,7 +8,11 @@ sce_linux::config:
       password_auth_file: 'password-auth-ac'
       system_auth_file: 'system-auth-ac'
       password_auth_symlink: 'password-auth'
-      system_auth_symlink: 'system-auth'   
+      system_auth_symlink: 'system-auth'
+    # Debian's aideinit cannot expand the @@{DBDIR} macros in the module's aide.conf template.
+    # Supply a config with literal paths instead (replaces all of the module's conf_* options).
+    ensure_aide_is_installed:
+      conf_source: 'puppet:///modules/profile/aide/aide.conf'
   ignore:
     - 'ensure_rsync_is_not_installed_or_the_rsyncd_service_is_masked'
     - 'ensure_message_of_the_day_is_configured_properly'
