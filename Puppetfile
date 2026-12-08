@@ -114,3 +114,10 @@ mod 'psreed-containerlab', :latest
 # mod 'puppet-splunk', '10.0.0'
 # mod 'puppetlabs-splunk_hec', '2.0.1'
 
+## Trivy POC Module
+mod 'trivy',
+  git: 'https://github.com/paul-riley/trivy',
+  branch: 'main'
+
+
+
